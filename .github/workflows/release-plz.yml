@@ -41,7 +41,7 @@ jobs:
           # token, which cannot trigger workflows. That failure is invisible;
           # without the persisted credential it is loud instead.
           persist-credentials: false
-      - uses: dtolnay/rust-toolchain@683b588c487a69d01f6c6ddf40f036ff682cc2c8 # master
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # master
         with:
           toolchain: stable
       # Tags and PRs created with the default GITHUB_TOKEN do NOT start workflow
@@ -82,7 +82,7 @@ jobs:
 
       - name: release-plz
         id: release-plz
-        uses: MarcoIeni/release-plz-action@66b324fd6c72d05d2a08568492ecdd62bfb8a62b # v0.5.148
+        uses: MarcoIeni/release-plz-action@657f8e1af14ddd2a742c9aa156dcf4074329f273 # v0.5.150
         with:
           # Explicit intent, not a behaviour change: action.yml at the SHA
           # pinned above already declares `default: "0.3.160"`, so this is a
